@@ -30,7 +30,24 @@ const experiences = [
     ],
   },
   {
-    period: "Noc 2022 - Nov 2023",
+    period: "2026",
+    role: "UI/UX Designer (Freelance)",
+    company: "Dwellys",
+    companyLogo: "/images/design/dwellys/dwellys-logo.png",
+    companyURL: "/design/dwellys",
+    bullets: [
+      "Designed end-to-end UI/UX for a video-first property listing platform across 14 user flows on web and mobile.",
+      "Designed discovery and search, guided property listing, identity verification, video upload, property management and billing flows.",
+      "Built a consistent visual language of colour, components and layout so every flow feels like one product.",
+    ],
+    techStack: [
+      { icon: "devicon:figma", name: "Figma" },
+      { icon: "mdi:sitemap-outline", name: "User Flows" },
+      { icon: "mdi:monitor-cellphone", name: "Responsive Design" },
+    ],
+  },
+  {
+    period: "Nov 2022 - Nov 2023",
     role: "IT Support (NSP)",
     company: "Margins group",
     companyLogo: "/images/margins.svg",

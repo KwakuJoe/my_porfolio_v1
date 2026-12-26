@@ -49,8 +49,8 @@ export default function AboutMe() {
                         <motion.div variants={itemVariants} className="flex flex-col gap-y-4 w-full">
 
                             <p className="text-base leading-8  mb-6 font-light">
-                                I am a <strong className="font-semibold ">Frontend Developer</strong>
-                                with a strong focus on building
+                                I am a <strong className="font-semibold">Frontend Developer</strong> and
+                                <strong className="font-semibold">{" "}UI/UX Designer</strong> with a strong focus on designing and building
                                 <strong className="font-semibold ">{" "} scalable</strong>,
                                 <strong className="font-semibold ">{" "} performant</strong>, and
                                 <strong className="font-semibold "> {" "}user-focused web applications</strong>.
@@ -61,6 +61,15 @@ export default function AboutMe() {
                                 <strong className="font-semibold">{" "} Next.js</strong>,
                                 I craft intuitive digital experiences that bridge the gap between
                                 business objectives and user expectations.
+                            </p>
+                            <p className="text-base leading-8 mb-6 font-light">
+                                I started my career as a
+                                <strong className="font-semibold">{" "}UI/UX designer</strong>, and I still design products for clients,
+                                from <strong className="font-semibold">user flows</strong> and
+                                <strong className="font-semibold">{" "}wireframes</strong> to high-fidelity
+                                <strong className="font-semibold">{" "}interfaces and prototypes in Figma</strong>.
+                                Because I also write the code, my designs account for real data, empty and error states,
+                                and how they will actually be built.
                             </p>
                             <p className="text-base leading-8  font-light">
                                 Over the years, I have collaborated with

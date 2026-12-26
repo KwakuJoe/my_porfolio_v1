@@ -4,7 +4,7 @@ import { Icon } from "@iconify/react";
 import type { CaseStudy } from "@/data/caseStudies";
 import GalleryLightbox from "@/components/custom/case_study/GalleryLightbox";
 
-export default function CaseStudyGallery({ study }: { study: CaseStudy }) {
+export default function CaseStudyGallery({ study }: { study: Pick<CaseStudy, "gallery"> }) {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   if (study.gallery.length === 0) return null;
