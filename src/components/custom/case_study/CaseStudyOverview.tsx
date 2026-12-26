@@ -2,7 +2,7 @@ import { motion } from "motion/react";
 import { Icon } from "@iconify/react";
 import type { CaseStudy } from "@/data/caseStudies";
 
-export default function CaseStudyOverview({ study }: { study: CaseStudy }) {
+export default function CaseStudyOverview({ study }: { study: Pick<CaseStudy, "overview" | "highlights"> }) {
   return (
     <div className="flex flex-col gap-y-8 md:px-10 px-5 md:py-10 py-6">
       <motion.div

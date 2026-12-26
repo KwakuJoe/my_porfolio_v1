@@ -5,6 +5,8 @@ import Home from "@/pages/home";
 import Contact from "@/pages/contact";
 import Projects from "@/pages/projects";
 import CaseStudy from "@/pages/case_study";
+import Design from "@/pages/design";
+import DesignCaseStudy from "@/pages/design_case_study";
 
 const router = createBrowserRouter([
     {
@@ -15,6 +17,8 @@ const router = createBrowserRouter([
             { index: true, element: <Home /> },
             { path: "projects", element: <Projects /> },
             { path: "projects/:slug", element: <CaseStudy /> },
+            { path: "design", element: <Design /> },
+            { path: "design/:slug", element: <DesignCaseStudy /> },
             { path: "contact", element: <Contact /> },
         ]
     }

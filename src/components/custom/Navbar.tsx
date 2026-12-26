@@ -2,6 +2,10 @@
 import { useEffect, useState } from "react";
 import { Icon } from "@iconify/react";
 import { NavLink } from "react-router";
+import { Tooltip, TooltipPopup, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
+
+const tipClass =
+  "border-0 bg-gray-900 text-white dark:bg-zinc-100 dark:text-zinc-900 font-medium px-0.5";
 
 const navItems = [
   {
@@ -13,6 +17,11 @@ const navItems = [
     label: "Projects",
     to: "/projects",
     icon: "mdi:briefcase-outline",
+  },
+  {
+    label: "Design",
+    to: "/design",
+    icon: "mdi:palette-outline",
   },
   {
     label: "Contact",
@@ -54,7 +63,7 @@ export default function TopGlassNav() {
         dark:shadow-[0_8px_30px_rgba(0,0,0,0.35)]
       "
       style={{
-        width: "min(88vw, 300px)",
+        width: "min(88vw, 360px)",
       }}
     >
       <div
@@ -73,10 +82,14 @@ export default function TopGlassNav() {
         "
       />
 
-      <div className="relative grid grid-cols-4 gap-1">
+      <TooltipProvider delay={150}>
+      <div className="relative grid grid-cols-5 gap-1">
         {navItems.map((item) => (
+          <Tooltip key={item.to}>
+          <TooltipTrigger
+            render={(props) => (
           <NavLink
-            key={item.to}
+            {...props}
             to={item.to}
             end={item.to === "/"}
             aria-label={item.label}
@@ -99,9 +112,19 @@ export default function TopGlassNav() {
               className="transition-all duration-200 group-hover:-translate-y-0.5"
             />
           </NavLink>
+            )}
+          />
+          <TooltipPopup side="bottom" sideOffset={10} className={tipClass}>
+            {item.label}
+          </TooltipPopup>
+          </Tooltip>
         ))}
 
+        <Tooltip>
+          <TooltipTrigger
+            render={(props) => (
         <button
+          {...props}
           type="button"
           onClick={toggleTheme}
           aria-label="Toggle theme"
@@ -119,7 +142,14 @@ export default function TopGlassNav() {
             className="transition-all duration-200 group-hover:-translate-y-0.5"
           />
         </button>
+            )}
+          />
+          <TooltipPopup side="bottom" sideOffset={10} className={tipClass}>
+            {theme === "dark" ? "Light mode" : "Dark mode"}
+          </TooltipPopup>
+        </Tooltip>
       </div>
+      </TooltipProvider>
     </nav>
   );
 }

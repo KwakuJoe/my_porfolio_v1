@@ -55,6 +55,15 @@ export default function MyProjects() {
                 <Icon icon="mdi:arrow-right" className="text-base transition-transform group-hover:translate-x-0.5" />
               </Link>
             </motion.div>
+            <motion.div variants={headingVariants}>
+              <Link
+                to="/design"
+                className="inline-flex items-center gap-1.5 text-sm text-gray-500 dark:text-zinc-400 hover:text-gray-900 dark:hover:text-zinc-100 transition-colors group"
+              >
+                View UI/UX design work
+                <Icon icon="mdi:arrow-right" className="text-base transition-transform group-hover:translate-x-0.5" />
+              </Link>
+            </motion.div>
           </div>
 
           {/* Right col — grid */}

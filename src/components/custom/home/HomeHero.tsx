@@ -44,15 +44,21 @@ export default function HomeHero() {
             </motion.h1>
 
             <motion.div variants={itemVariants} className="flex md:w-[70%] w-full">
-              <p className="leading-7 font-light">I’m  <span className="font-semibold "> Joseph Kwaku Ampah</span>, I’m Joseph, a Software Developer based in Accra, Ghana, currently building scalable fintech products at Brij Fintech.</p>
+              <p className="leading-7 font-light">I’m <span className="font-semibold">Joseph Kwaku Ampah</span>, a Software Developer and UI/UX Designer based in Accra, Ghana, currently building scalable fintech products at Brij Fintech.</p>
             </motion.div>
 
-            <motion.div variants={itemVariants}>
+            <motion.div variants={itemVariants} className="flex flex-wrap items-center gap-3">
               <Link
                 to="/contact"
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold bg-gray-900 dark:bg-zinc-100 text-white dark:text-zinc-900 hover:bg-gray-700 dark:hover:bg-zinc-300 transition-colors"
               >
                 Get in touch
+              </Link>
+              <Link
+                to="/design"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold border border-gray-200 dark:border-zinc-800 text-gray-900 dark:text-zinc-100 hover:bg-gray-100 dark:hover:bg-zinc-900 transition-colors"
+              >
+                See my design work
               </Link>
             </motion.div>
           </div>
@@ -68,7 +74,7 @@ export default function HomeHero() {
                 <OnlineIndicator />
                 <p className="text-sm font-mono font-light">OPEN TO WORK</p>
               </div>
-              <p className="leading-7 font-light">I’m a Frontend Developer specializing in <span className="font-semibold"> Vue.js, React, Nuxt js and Next Js</span> with a strong focus on building scalable, high-performance web experiences for the fintech space.</p>
+              <p className="leading-7 font-light">I design and build web products end to end: user flows and interfaces in <span className="font-semibold">Figma</span>, then production frontends in <span className="font-semibold">Vue.js, React, Nuxt.js and Next.js</span>, with a strong focus on scalable, high-performance experiences for the fintech space.</p>
               <p className="leading-7 font-light">Over the past 2+ years, I’ve shipped payment platforms used across 3+ African markets, helping merchants process transactions faster and more reliably.</p>
             </motion.div>
           </div>
